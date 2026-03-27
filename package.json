@@ -1,0 +1,28 @@
+
+
+{
+  "name": "si-unri-telegram-bot",
+  "version": "1.0.0",
+  "description": "Virtual Assistant for Mahasiswa SI UNRI",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "si",
+    "unri",
+    "ai"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "axios": "^1.6.8",
+    "dotenv": "^16.4.5",
+    "express": "^5.2.1",
+    "telegraf": "^4.16.3"
+  }
+}

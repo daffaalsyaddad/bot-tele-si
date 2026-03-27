@@ -1,0 +1,110 @@
+{
+  "informasiUmum": {
+    "programStudi": "Sistem Informasi",
+    "fakultas": "Fakultas Matematika dan Ilmu Pengetahuan Alam (FMIPA)",
+    "universitas": "Universitas Riau (UNRI)"
+  },
+  "strukturOrganisasi": {
+    "ketuaJurusan": "Dr. Fulan Surya, S.Kom., M.Kom.",
+    "kaprodi": "Budi Santoso, S.T., M.T.",
+    "sekretaris": "Siti Aminah, S.Kom., M.Sc."
+  },
+  "dosen": [
+    {
+      "nama": "Dr. Fulan Surya, S.Kom., M.Kom.",
+      "bidangKeahlian": ["Rekayasa Perangkat Lunak", "Kecerdasan Buatan"],
+      "kontak": "fulan.surya@staff.unri.ac.id"
+    },
+    {
+      "nama": "Budi Santoso, S.T., M.T.",
+      "bidangKeahlian": ["Jaringan Komputer", "Keamanan Siber"],
+      "kontak": "budi.santoso@staff.unri.ac.id"
+    },
+    {
+      "nama": "Siti Aminah, S.Kom., M.Sc.",
+      "bidangKeahlian": ["Sistem Pendukung Keputusan", "Data Mining"],
+      "kontak": "siti.aminah@staff.unri.ac.id"
+    }
+  ],
+  "mataKuliah": {
+    "semester1": [
+      {
+        "kode": "SI101",
+        "nama": "Algoritma dan Pemrograman",
+        "sks": 3,
+        "deskripsi": "Dasar logika pemrograman menggunakan bahasa C++."
+      },
+      {
+        "kode": "SI102",
+        "nama": "Pengantar Sistem Informasi",
+        "sks": 3,
+        "deskripsi": "Konsep dasar sistem informasi dalam organisasi dan bisnis."
+      }
+    ],
+    "semester4": [
+      {
+        "kode": "SI401",
+        "nama": "Rekayasa Perangkat Lunak",
+        "sks": 3,
+        "deskripsi": "Metodologi pengembangan sistem dan manajemen proyek IT."
+      },
+      {
+        "kode": "SI402",
+        "nama": "Basis Data Lanjut",
+        "sks": 3,
+        "deskripsi": "Pemrograman SQL, tuning, dan perancangan basis data relasional."
+      }
+    ]
+  },
+  "administrasi": {
+    "kerjaPraktek": {
+      "deskripsi": "Kegiatan magang mahasiswa di perusahaan atau instansi pemerintah.",
+      "syarat": [
+        "Telah menempuh minimal 90 SKS",
+        "IPK minimal 2.00",
+        "Telah lulus mata kuliah Rekayasa Perangkat Lunak dan Basis Data"
+      ],
+      "alur": [
+        "Mengajukan surat permohonan KP ke TU",
+        "Mendapatkan balasan penerimaan dari instansi",
+        "Penunjukan dosen pembimbing oleh Kaprodi",
+        "Pelaksanaan KP (minimal 1 bulan)",
+        "Seminar hasil KP"
+      ]
+    },
+    "skripsi": {
+      "deskripsi": "Tugas akhir sebagai syarat kelulusan Sarjana Komputer (S.Kom).",
+      "syarat": [
+        "Telah menempuh minimal 120 SKS",
+        "Lulus mata kuliah Metodologi Penelitian",
+        "Tidak memiliki nilai E",
+        "Telah menyelesaikan Kerja Praktek"
+      ],
+      "alur": [
+        "Pendaftaran dan pengusulan judul",
+        "Seminar Proposal (Sempro)",
+        "Penelitian dan Bimbingan berkala",
+        "Seminar Hasil (Semhas)",
+        "Sidang Komprehensif/Meja Hijau",
+        "Pendaftaran Wisuda"
+      ]
+    }
+  },
+  "fasilitas": [
+    {
+      "nama": "Laboratorium Komputer",
+      "lokasi": "Gedung C, Lantai 2",
+      "jamOperasional": "08.00 - 16.00 WIB"
+    },
+    {
+      "nama": "Ruang Baca / Perpustakaan Jurusan",
+      "lokasi": "Gedung B, Lantai 1",
+      "jamOperasional": "08.00 - 15.00 WIB"
+    },
+    {
+      "nama": "Ruang Sekretariat HIMA",
+      "lokasi": "Gedung Pusat Kegiatan Mahasiswa (PKM)",
+      "jamOperasional": "Fleksibel"
+    }
+  ]
+}
