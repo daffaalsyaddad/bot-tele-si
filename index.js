@@ -12,7 +12,7 @@ const app = express();
 app.get('/', (req, res) => {
     res.send('Asisten SI-UNRI is ON and Running 24/7!');
 });
-const port = process.env.PORT || 3000;
+const port = 7860;
 app.listen(port, () => {
     console.log(`[SYSTEM] Web server is awake on port ${port}`);
 });
@@ -105,7 +105,7 @@ bot.on('text', async (ctx) => {
         1. Jawab menggunakan bahasa Indonesia yang santai, asik, tapi tetap sopan selayaknya asisten kampus.
         2. Gunakan DATA PENGETAHUAN di atas sebagai panduan utama. Jika ada BERITA TERBARU, rangkum dan sertakan dalam jawabanmu.
         3. Jika informasi yang ditanya tidak ada di data, jangan mengarang bebas. Katakan saja kamu belum punya informasinya.
-        4. Gunakan format yang rapi dan enak dibaca di layar HP (gunakan bullet points, bold, atau emoji secukupnya).
+        4. Gunakan format teks biasa. DILARANG KERAS menggunakan tanda bintang ganda (**) atau format Markdown lainnya.
         5. DILARANG KERAS menampilkan proses berpikir atau tag <think>.
         `;
 
@@ -115,7 +115,7 @@ bot.on('text', async (ctx) => {
 
         // Hapus pesan "loading" dan kirim hasil akhir
         await ctx.deleteMessage(processingMsg.message_id).catch(() => {});
-        await ctx.reply(aiText, { parse_mode: 'Markdown' });
+        await ctx.reply(aiText);
 
     } catch (error) {
         console.error('❌ [GEMINI/BOT ERROR]:', error);
